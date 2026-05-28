@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moosekit Specimen</title>
+    <link rel="stylesheet" href="../dist/moose.css">
+    <script defer src="../dist/moose.js"></script>
+  </head>
+  <body>
+    <main class="mm-site">
+      <header class="mm-header mm-wide">
+        <a class="mm-brand" href="./index.html">
+          <span class="mm-mark">mm</span>
+          <span>massive moose</span>
+        </a>
+        <nav class="mm-nav" aria-label="Primary">
+          <a href="./index.html">home</a>
+          <a href="#" aria-current="page">specimen</a>
+          <a href="#">github</a>
+        </nav>
+      </header>
+
+      <section class="mm-hero mm-wide">
+        <div>
+          <p class="mm-kicker">specimen &middot; css-first substrate</p>
+          <h1>Normal HTML should carry the page.</h1>
+          <p class="mm-lede">
+            Moosekit styles everyday elements first: headings, paragraphs, links,
+            lists, code, forms, tables, and a few reusable layout patterns.
+          </p>
+          <div class="mm-actions">
+            <a class="mm-button" data-variant="primary" href="#forms">Review forms</a>
+            <a class="mm-button" href="#components">View components</a>
+          </div>
+        </div>
+
+        <aside class="mm-panel">
+          <div class="mm-card">
+            <div class="mm-command-header">
+              <div>
+                <h3>Install</h3>
+                <p>Static assets or framework imports.</p>
+              </div>
+              <mm-copy text="import &quot;@massivemoose/design/css&quot;;">
+                <button type="button">Copy</button>
+              </mm-copy>
+            </div>
+            <pre><code>import "@massivemoose/design/css";
+import "@massivemoose/design/components";</code></pre>
+          </div>
+        </aside>
+      </section>
+
+      <section class="mm-band">
+        <div class="mm-grid mm-wide">
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Typography</h3>
+              <span class="mm-pill">base</span>
+            </div>
+            <p>Headings balance, paragraphs breathe, links are obvious, and code stays compact.</p>
+            <p><a href="#type">Inspect type &rarr;</a></p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Patterns</h3>
+              <span class="mm-pill">css</span>
+            </div>
+            <p>Cards, panels, grids, callouts, and status pills cover common technical pages.</p>
+            <p><a href="#patterns">Inspect patterns &rarr;</a></p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Behavior</h3>
+              <span class="mm-pill">islands</span>
+            </div>
+            <p>Optional web components add copy buttons, disclosures, and tabs.</p>
+            <p><a href="#components">Inspect components &rarr;</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="type" class="mm-specimen mm-wide">
+        <div>
+          <p class="mm-eyebrow">type</p>
+          <h2>Readable by default.</h2>
+        </div>
+
+        <article class="mm-prose">
+          <h1>Heading level one</h1>
+          <p>
+            A normal paragraph contains a <a href="#">text link</a>, a short run of
+            <code>inline code</code>, and enough words to show line height and measure.
+            The page should feel useful before it feels decorated.
+          </p>
+
+          <h2>Heading level two</h2>
+          <p>
+            Moosekit keeps the palette narrow: charcoal surfaces, warm text, quiet
+            borders, and one amber accent. The system is meant for personal systems,
+            technical notes, and small operational tools.
+          </p>
+
+          <h3>Heading level three</h3>
+          <ul>
+            <li>Plain unordered lists inherit the prose rhythm.</li>
+            <li>List items use muted text by default.</li>
+            <li>Links and inline code remain easy to scan.</li>
+          </ul>
+
+          <ol>
+            <li>Start with native markup.</li>
+            <li>Add layout classes only when the page needs structure.</li>
+            <li>Use components only when behavior is required.</li>
+          </ol>
+
+          <blockquote>
+            <p>The substrate should make new pages feel finished before they feel designed.</p>
+          </blockquote>
+
+          <pre><code>main.mm-site
+  header.mm-header.mm-wide
+  section.mm-hero.mm-wide
+  article.mm-prose</code></pre>
+
+          <p>Keyboard hints such as <kbd>Cmd</kbd> + <kbd>K</kbd> remain compact.</p>
+        </article>
+      </section>
+
+      <section id="forms" class="mm-specimen mm-wide">
+        <div>
+          <p class="mm-eyebrow">forms</p>
+          <h2>Native controls, styled quietly.</h2>
+        </div>
+
+        <form class="mm-prose">
+          <div class="mm-form-grid">
+            <div class="mm-field">
+              <label for="project">Project name</label>
+              <input id="project" name="project" placeholder="ovek">
+              <small>Use a short name that works in URLs and logs.</small>
+            </div>
+
+            <div class="mm-field">
+              <label for="kind">Project type</label>
+              <select id="kind" name="kind">
+                <option>Static site</option>
+                <option>Go service</option>
+                <option>Background workflow</option>
+              </select>
+            </div>
+
+            <div class="mm-field">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" placeholder="What should future you know?"></textarea>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Deployment posture</legend>
+            <p>
+              <label><input type="checkbox" name="backup" checked> Enable backups</label>
+            </p>
+            <p>
+              <label><input type="radio" name="deploy" checked> Manual deploys</label>
+            </p>
+            <p>
+              <label><input type="radio" name="deploy"> Auto deploys</label>
+            </p>
+          </fieldset>
+
+          <div class="mm-actions">
+            <button type="submit">Save project</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="mm-specimen mm-wide">
+        <div>
+          <p class="mm-eyebrow">tables</p>
+          <h2>Dense, not cramped.</h2>
+        </div>
+
+        <div class="mm-prose">
+          <table>
+            <caption>Example service inventory</caption>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Status</th>
+                <th>Host</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ovek-web</td>
+                <td><span class="mm-status">online</span></td>
+                <td>moosebox-01</td>
+              </tr>
+              <tr>
+                <td>pocketbase</td>
+                <td><span class="mm-status">sidecar</span></td>
+                <td>moosebox-01</td>
+              </tr>
+              <tr>
+                <td>nightly-jobs</td>
+                <td><span class="mm-status">queued</span></td>
+                <td>moosebox-01</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="patterns" class="mm-band">
+        <div class="mm-grid mm-wide">
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Card</h3>
+              <span class="mm-pill">pattern</span>
+            </div>
+            <p>Cards frame repeated items such as project summaries, notes, and service entries.</p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Callout</h3>
+              <span class="mm-pill">pattern</span>
+            </div>
+            <p>Callouts highlight install commands, constraints, or decision notes.</p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Grid</h3>
+              <span class="mm-pill">layout</span>
+            </div>
+            <p>Responsive grids keep repeated content readable without utility classes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="components" class="mm-specimen mm-wide">
+        <div>
+          <p class="mm-eyebrow">components</p>
+          <h2>Behavioral islands only.</h2>
+        </div>
+
+        <div class="mm-prose">
+          <div class="mm-callout">
+            <div class="mm-callout-header">
+              <div>
+                <h3>Copy</h3>
+                <p>A custom element wraps clipboard behavior around a native button.</p>
+              </div>
+              <mm-copy text="ovek deploy">
+                <button type="button">Copy</button>
+              </mm-copy>
+            </div>
+            <pre><code>&lt;mm-copy text="ovek deploy"&gt;&lt;/mm-copy&gt;</code></pre>
+          </div>
+
+          <details>
+            <summary>Native details are styled too</summary>
+            <p>Use native disclosure first when custom behavior is unnecessary.</p>
+          </details>
+
+          <mm-disclosure class="mm-callout">
+            <button data-mm-disclosure-trigger type="button" aria-expanded="false">Enhanced disclosure</button>
+            <div data-mm-disclosure-panel hidden>
+              <p>This panel is controlled by the web component and uses ARIA state.</p>
+            </div>
+          </mm-disclosure>
+
+          <mm-tabs>
+            <div data-mm-tabs-list role="tablist">
+              <button data-mm-tab type="button" role="tab" aria-selected="true">CSS</button>
+              <button data-mm-tab type="button" role="tab" aria-selected="false">HTML</button>
+              <button data-mm-tab type="button" role="tab" aria-selected="false">JS</button>
+            </div>
+            <section data-mm-panel role="tabpanel">
+              <h3>CSS first</h3>
+              <p>The stylesheet is the product. Components only add behavior.</p>
+            </section>
+            <section data-mm-panel role="tabpanel" hidden>
+              <h3>Native HTML</h3>
+              <p>Headings, forms, tables, and prose should be readable with no JavaScript.</p>
+            </section>
+            <section data-mm-panel role="tabpanel" hidden>
+              <h3>Small JavaScript</h3>
+              <p>Copy buttons, tabs, and disclosures enhance already usable markup.</p>
+            </section>
+          </mm-tabs>
+        </div>
+      </section>
+
+      <footer class="mm-footer mm-wide">
+        <p>&copy; Massive Moose</p>
+        <p>Plain HTML &middot; small CSS &middot; useful components</p>
+      </footer>
+    </main>
+  </body>
+</html>

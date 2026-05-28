@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+
+  --mm-bg: #0d0f10;
+  --mm-bg-rgb: 13 15 16;
+  --mm-surface: #121516;
+  --mm-surface-2: #171a1b;
+  --mm-surface-3: #1d2021;
+  --mm-text: #e7e1d7;
+  --mm-strong: #f2eadf;
+  --mm-muted: #a69f95;
+  --mm-faint: #817a71;
+  --mm-border: #2a2e30;
+  --mm-border-strong: #3a4144;
+  --mm-selected: #23201c;
+  --mm-accent: #d9823b;
+  --mm-accent-hover: #eba35f;
+  --mm-accent-soft: #201811;
+  --mm-danger: #e06f5f;
+  --mm-success: #8abf79;
+
+  --mm-font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mm-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --mm-radius-sm: 0.45rem;
+  --mm-radius-md: 0.5rem;
+  --mm-radius-lg: 0.5rem;
+  --mm-radius-pill: 999px;
+
+  --mm-measure: 68ch;
+  --mm-wide: 72rem;
+  --mm-gutter: 1rem;
+
+  --mm-focus: 0 0 0 3px rgb(217 130 59 / 0.28);
+  --mm-shadow: 0 1.5rem 4rem rgb(0 0 0 / 0.2);
+  --mm-transition: 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 700px) {
+  :root {
+    --mm-gutter: 2rem;
+  }
+}
+
+@media (max-width: 520px) {
+  :root {
+    --mm-gutter: 0.875rem;
+  }
+}

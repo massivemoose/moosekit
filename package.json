@@ -1,0 +1,36 @@
+{
+  "name": "@massivemoose/design",
+  "version": "0.1.0",
+  "description": "A small dark-first CSS design substrate for Massive Moose and Ovek.",
+  "type": "module",
+  "private": false,
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "exports": {
+    ".": {
+      "default": "./dist/moose.js"
+    },
+    "./css": "./dist/moose.css",
+    "./components": "./dist/moose.js",
+    "./moose.css": "./dist/moose.css",
+    "./moose.js": "./dist/moose.js"
+  },
+  "style": "./dist/moose.css",
+  "module": "./dist/moose.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "css",
+    "design-system",
+    "web-components",
+    "massive-moose",
+    "ovek"
+  ],
+  "license": "MIT"
+}

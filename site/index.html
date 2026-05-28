@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moosekit</title>
+    <link rel="stylesheet" href="../dist/moose.css">
+    <script defer src="../dist/moose.js"></script>
+  </head>
+  <body>
+    <main class="mm-site">
+      <header class="mm-header mm-wide">
+        <a class="mm-brand" href="./index.html">
+          <span class="mm-mark">mm</span>
+          <span>massive moose</span>
+        </a>
+        <nav class="mm-nav" aria-label="Primary">
+          <a href="#">writing</a>
+          <a href="#">projects</a>
+          <a href="#">notes</a>
+          <a href="#">github</a>
+        </nav>
+      </header>
+
+      <section class="mm-hero mm-wide">
+        <div>
+          <p class="mm-kicker">personal systems &middot; small software &middot; self-hosted tools</p>
+          <h1>Software with fewer moving parts.</h1>
+          <p class="mm-lede">
+            A dark-first, content-forward house style for Massive Moose, Ovek,
+            technical notes, and small web tools. Plain HTML should look good
+            before JavaScript does anything.
+          </p>
+          <div class="mm-actions">
+            <a class="mm-button" data-variant="primary" href="#">View projects</a>
+            <a class="mm-button" href="./specimen.html">View specimen</a>
+          </div>
+        </div>
+
+        <aside class="mm-panel">
+          <div class="mm-card">
+            <div class="mm-command-header">
+              <div>
+                <h3>ovek</h3>
+                <p>application capsule</p>
+              </div>
+              <span class="mm-status">alpha</span>
+            </div>
+
+            <pre><code>$ ovek init
+$ ovek add web ./site
+$ ovek add workflow ./jobs
+$ ovek deploy
+
+built with buildpacks
+attached pocketbase sidecar
+deployed to moosebox-01</code></pre>
+
+            <div class="mm-metrics">
+              <div><strong>1</strong><span>vps</span></div>
+              <div><strong>n</strong><span>apps</span></div>
+              <div><strong>js</strong><span>jobs</span></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="mm-band">
+        <div class="mm-grid mm-wide">
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Ovek</h3>
+              <span class="mm-pill">deploy</span>
+            </div>
+            <p>A small self-hosted PaaS for apps, sidecars, and background workflows on one VPS.</p>
+            <p><a href="#">Read more &rarr;</a></p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Algo Moose</h3>
+              <span class="mm-pill">trading</span>
+            </div>
+            <p>A Go trading bot with broker abstractions, tax-lot questions, and operational guardrails.</p>
+            <p><a href="#">Read more &rarr;</a></p>
+          </article>
+
+          <article class="mm-card">
+            <div class="mm-card-header">
+              <h3>Travel Graph</h3>
+              <span class="mm-pill">maps</span>
+            </div>
+            <p>A graph-oriented way to organize places, relationships, client feedback, and trip knowledge.</p>
+            <p><a href="#">Read more &rarr;</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mm-specimen mm-wide">
+        <div>
+          <p class="mm-eyebrow">specimen</p>
+          <h2>Normal HTML, lightly opinionated.</h2>
+        </div>
+
+        <article class="mm-prose">
+          <p class="mm-lede">
+            The system should feel like a good default: readable prose, calm
+            navigation, obvious links, sturdy forms, and a few useful components
+            where native HTML stops being enough.
+          </p>
+
+          <h2>Design principles</h2>
+          <p>
+            Use dark surfaces, warm text, one muted accent, generous line-height,
+            and simple borders. The brand can be playful in naming and iconography,
+            but the interface should stay quiet.
+          </p>
+
+          <blockquote>
+            <p>The best version of this system makes new pages feel finished before they feel designed.</p>
+          </blockquote>
+        </article>
+      </section>
+
+      <footer class="mm-footer mm-wide">
+        <p>&copy; Massive Moose</p>
+        <p>Plain HTML &middot; small CSS &middot; useful components</p>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{{ define "title" }}{{ .Brand }}{{ end }}
+
+{{ define "content" }}
+<section class="mm-hero mm-wide">
+  <div>
+    <p class="mm-kicker">{{ .Kicker }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="mm-lede">{{ .Lede }}</p>
+    <div class="mm-actions">
+      <a class="mm-button" data-variant="primary" href="/projects">View projects</a>
+      <a class="mm-button" href="/notes">Read notes</a>
+    </div>
+  </div>
+</section>
+
+<section class="mm-band">
+  <div class="mm-grid mm-wide">
+    {{ range .Projects }}
+    <article class="mm-card">
+      <div class="mm-card-header">
+        <h3>{{ .Title }}</h3>
+        <span class="mm-pill">{{ .Tag }}</span>
+      </div>
+      <p>{{ .Summary }}</p>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

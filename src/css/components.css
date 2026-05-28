@@ -1,0 +1,251 @@
+.mm-button[data-variant="primary"] {
+  border-color: transparent;
+  background: var(--mm-accent);
+  color: #17100b;
+}
+
+.mm-button[data-variant="primary"]:hover {
+  background: var(--mm-accent-hover);
+  color: #17100b;
+}
+
+.mm-panel,
+.mm-card {
+  min-inline-size: 0;
+  border: 1px solid var(--mm-border);
+  border-radius: var(--mm-radius-lg);
+  background: var(--mm-surface);
+}
+
+.mm-panel {
+  padding: 1rem;
+  box-shadow: var(--mm-shadow);
+}
+
+@media (min-width: 820px) {
+  .mm-panel {
+    margin-block-start: 2.5rem;
+  }
+}
+
+.mm-card {
+  padding: 1.25rem;
+  transition: border-color var(--mm-transition);
+}
+
+.mm-card:hover {
+  border-color: var(--mm-border-strong);
+}
+
+.mm-card > * + * {
+  margin-block-start: 1rem;
+}
+
+.mm-card-header,
+.mm-command-header,
+.mm-callout-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1rem;
+}
+
+@media (max-width: 520px) {
+  .mm-card-header,
+  .mm-command-header,
+  .mm-callout-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+.mm-kicker,
+.mm-eyebrow,
+.mm-pill {
+  color: var(--mm-faint);
+  font-family: var(--mm-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.mm-kicker {
+  margin-block-end: 1rem;
+  color: var(--mm-accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+}
+
+.mm-lede {
+  max-inline-size: 42rem;
+  margin-block-start: 1.75rem;
+  color: #b9b1a6;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.mm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block-start: 2rem;
+}
+
+.mm-pill {
+  border: 1px solid var(--mm-border);
+  border-radius: var(--mm-radius-pill);
+  padding: 0.2rem 0.5rem;
+  white-space: nowrap;
+}
+
+.mm-status {
+  border: 1px solid #3b332b;
+  border-radius: var(--mm-radius-pill);
+  background: var(--mm-accent-soft);
+  color: var(--mm-accent);
+  padding: 0.2rem 0.5rem;
+  font-family: var(--mm-font-mono);
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.mm-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-block-start: 1rem;
+}
+
+.mm-metrics div {
+  border: 1px solid var(--mm-border);
+  border-radius: var(--mm-radius-md);
+  background: var(--mm-surface-2);
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.mm-metrics strong {
+  display: block;
+  color: var(--mm-strong);
+  font-family: var(--mm-font-mono);
+  font-weight: 500;
+}
+
+.mm-metrics span {
+  color: var(--mm-muted);
+  font-size: 0.8rem;
+}
+
+.mm-callout {
+  min-inline-size: 0;
+  border: 1px solid var(--mm-border);
+  border-radius: var(--mm-radius-lg);
+  background: var(--mm-surface);
+  padding: 1.25rem;
+}
+
+.mm-form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.mm-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.mm-field small {
+  display: block;
+}
+
+mm-copy,
+mm-disclosure,
+mm-tabs {
+  display: block;
+}
+
+mm-copy {
+  display: inline-block;
+}
+
+mm-copy button[data-copied="true"] {
+  border-color: #3b332b;
+  background: var(--mm-accent-soft);
+  color: var(--mm-accent);
+}
+
+mm-disclosure [data-mm-disclosure-panel][hidden],
+mm-tabs [role="tabpanel"][hidden] {
+  display: none;
+}
+
+mm-disclosure [data-mm-disclosure-trigger] {
+  inline-size: 100%;
+  justify-content: space-between;
+}
+
+mm-disclosure [data-mm-disclosure-panel] {
+  margin-block-start: 1rem;
+}
+
+mm-tabs {
+  display: grid;
+  gap: 1rem;
+  min-inline-size: 0;
+}
+
+mm-tabs [role="tablist"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+mm-tabs [role="tab"] {
+  min-block-size: 2.25rem;
+  border-color: #252a2c;
+  background: var(--mm-surface);
+  color: var(--mm-muted);
+}
+
+mm-tabs [role="tab"][aria-selected="true"] {
+  border-color: #5d4431;
+  background: var(--mm-selected);
+  box-shadow: inset 0 0 0 1px rgb(217 130 59 / 0.24);
+  color: var(--mm-accent-hover);
+}
+
+mm-tabs [role="tab"]:hover {
+  color: var(--mm-strong);
+}
+
+mm-tabs [role="tab"][aria-selected="true"]:hover {
+  color: var(--mm-accent-hover);
+}
+
+mm-tabs [role="tabpanel"] {
+  min-inline-size: 0;
+  border: 1px solid var(--mm-border);
+  border-radius: var(--mm-radius-lg);
+  background: var(--mm-surface);
+  padding: 1rem;
+}
+
+@media (max-width: 520px) {
+  .mm-lede {
+    margin-block-start: 1.25rem;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .mm-actions {
+    margin-block-start: 1.5rem;
+  }
+
+  .mm-panel,
+  .mm-card,
+  .mm-callout,
+  mm-tabs [role="tabpanel"] {
+    padding: 1rem;
+  }
+}

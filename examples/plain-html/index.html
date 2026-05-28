@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moosekit Plain HTML</title>
+    <link rel="stylesheet" href="../../dist/moose.css">
+    <script defer src="../../dist/moose.js"></script>
+  </head>
+  <body>
+    <main class="mm-site">
+      <header class="mm-header mm-wide">
+        <a class="mm-brand" href="#">
+          <span class="mm-mark">mm</span>
+          <span>massive moose</span>
+        </a>
+        <nav class="mm-nav" aria-label="Primary">
+          <a href="#">writing</a>
+          <a href="#">projects</a>
+          <a href="#">notes</a>
+        </nav>
+      </header>
+
+      <section class="mm-hero mm-wide">
+        <div>
+          <p class="mm-kicker">plain html</p>
+          <h1>Small pages can still feel finished.</h1>
+          <p class="mm-lede">
+            Link one CSS file, optionally load one JavaScript file, and write
+            normal markup.
+          </p>
+          <div class="mm-actions">
+            <a class="mm-button" data-variant="primary" href="#">Primary action</a>
+            <button type="button">Native button</button>
+          </div>
+        </div>
+      </section>
+
+      <article class="mm-prose mm-container">
+        <h2>Usage</h2>
+        <p>Most content pages should only need semantic HTML and a few layout classes.</p>
+        <pre><code>&lt;link rel="stylesheet" href="/assets/moose.css"&gt;
+&lt;script type="module" src="/assets/moose.js"&gt;&lt;/script&gt;</code></pre>
+      </article>
+    </main>
+  </body>
+</html>
